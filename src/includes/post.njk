@@ -4,7 +4,7 @@ ogType: article
 ---
 <article class="article">
   <div class="col">
-    <p class="meta">{{ site.blogName }} &middot; {{ page.date | readableDate }}</p>
+    {# Articles dated through 2026-12-23 keep the original blog name; later ones carry the new one. #}<p class="meta">{% if (page.date | yyyymmdd) > "2026-12-23" %}The Next Chapter{% else %}{{ site.blogName }}{% endif %} &middot; {{ page.date | readableDate }}</p>
     <h1>{{ title }}</h1>
     <div class="lede-line"></div>
     <div class="body">
