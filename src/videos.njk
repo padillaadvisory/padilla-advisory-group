@@ -1,16 +1,16 @@
 ---
 layout: base.njk
 permalink: /videos/
-title: "Los Angeles Downsizing Videos | Padilla Advisory Group"
-description: "Short videos from Alex Padilla for longtime Los Angeles homeowners: downsizing, Prop 19 property tax base transfers, and selling a home in LA."
+title: "Should You Downsize Your Home in Los Angeles? | Alex Padilla"
+description: "Should you downsize? Alex Padilla answers the questions longtime Los Angeles homeowners ask about selling, Prop 19 and moving after 55, in short videos."
 ---
 <section class="page-hero">
   <div class="glow-top"></div>
   <div class="wrap">
     <div class="hero-rule"></div>
     <p class="eyebrow">What's Happening in LA</p>
-    <h1>Downsizing videos for {{ site.city }} homeowners.</h1>
-    <p class="intro">Short, plain-English episodes from {{ site.advisor.short }} on downsizing, Prop 19, and selling a longtime home in {{ site.city }}.</p>
+    <h1>Should you downsize your home in {{ site.city }}?</h1>
+    <p class="intro">It depends on three things: what your home is worth today, what a move would do to your property taxes, and how much house you still want to take care of. In these short videos, {{ site.advisor.short }} walks longtime {{ site.city }} homeowners through those decisions in plain English.</p>
   </div>
 </section>
 <section class="post-list">
@@ -18,10 +18,12 @@ description: "Short videos from Alex Padilla for longtime Los Angeles homeowners
     <div class="items">
       {% for video in videos %}
       <article class="video-item">
+        {% if video.question %}<h2>{{ video.question }}</h2>
+        <p class="answer">{{ video.answer }}</p>{% endif %}
         {% include "video-embed.njk" %}
         <span class="meta">{{ video.date | readableDate }}</span>
-        <h2>{{ video.title }}</h2>
-        <p>{{ video.description }}</p>
+        {% if video.question %}<h3>{{ video.title }}</h3>{% else %}<h2>{{ video.title }}</h2>
+        <p>{{ video.description }}</p>{% endif %}
         {% if video.topic %}<a class="more" href="{{ video.topic.url }}">{{ video.topic.label }} &rarr;</a>{% endif %}
       </article>
       {% endfor %}
