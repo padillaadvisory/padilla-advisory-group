@@ -10,7 +10,7 @@ const videos = [
     title: "California Prop 19 Explained: Take Your Property Tax Base With You After 55",
     description:
       "How longtime California homeowners 55 and older can move their property tax base to a new home. It's your tax base, not your tax bill, and only if you qualify and file the claim.",
-    question: "Can you keep your property tax base if you move after 55?",
+    question: "Can you transfer your property tax base in California after 55?",
     answer:
       "Often, yes. Prop 19 lets eligible California homeowners 55 and older move their tax base to a new home. It's your tax base, not your tax bill, and only if you qualify and file the claim.",
     topic: { url: "/prop-19/", label: "Read the full Prop 19 guide" },
