@@ -1,0 +1,31 @@
+---
+layout: base.njk
+permalink: /videos/
+title: "Los Angeles Downsizing Videos | Padilla Advisory Group"
+description: "Short videos from Alex Padilla for longtime Los Angeles homeowners: downsizing, Prop 19 property tax base transfers, and selling a home in LA."
+---
+<section class="page-hero">
+  <div class="glow-top"></div>
+  <div class="wrap">
+    <div class="hero-rule"></div>
+    <p class="eyebrow">What's Happening in LA</p>
+    <h1>Downsizing videos for {{ site.city }} homeowners.</h1>
+    <p class="intro">Short, plain-English episodes from {{ site.advisor.short }} on downsizing, Prop 19, and selling a longtime home in {{ site.city }}.</p>
+  </div>
+</section>
+<section class="post-list">
+  <div class="wrap">
+    <div class="items">
+      {% for video in videos %}
+      <article class="video-item">
+        {% include "video-embed.njk" %}
+        <span class="meta">{{ video.date | readableDate }}</span>
+        <h2>{{ video.title }}</h2>
+        <p>{{ video.description }}</p>
+        {% if video.topic %}<a class="more" href="{{ video.topic.url }}">{{ video.topic.label }} &rarr;</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% for video in videos %}{% include "video-schema.njk" %}{% endfor %}

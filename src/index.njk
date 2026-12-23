@@ -186,6 +186,21 @@ ogTitle: "Padilla Advisory Group | Downsizing & Inherited-Home Sales in Los Ange
     </div>
   </section>
 
+{% endraw %}
+  {% set video = videos[0] %}
+  <section class="latest-video" id="latest-video">
+    <div class="wrap grid">
+      {% include "video-embed.njk" %}
+      <div>
+        <p class="eyebrow">Latest video</p>
+        <h2>{{ video.title }}</h2>
+        <p class="lead">{{ video.description }}</p>
+        <a class="btn btn-primary" href="/videos/">See all videos</a>
+      </div>
+    </div>
+  </section>
+{% raw %}
+
   <!-- ================= LEAD MAGNET: THE PLAYBOOK ================= -->
   <section class="guide" id="playbook">
     <div class="wrap">

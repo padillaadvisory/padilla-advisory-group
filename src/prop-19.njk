@@ -14,6 +14,14 @@ description: "Age 55+ and selling a longtime California home? Prop 19 lets you t
 
       <p><strong>The short answer:</strong> if you're 55 or older, Proposition 19 lets you carry your existing Prop 13 property tax base to a replacement home anywhere in California, up to three times in your lifetime. You keep the low assessed value you've built over decades instead of being reassessed at today's market price. The rules are specific, so here's how it works in plain English.</p>
 
+      {% for video in videos %}{% if video.id == "pbrYuSSBaJc" %}
+      <figure class="video">
+        {% include "video-embed.njk" %}
+        <figcaption>Watch: Prop 19 explained. It's your tax base, not your tax bill, and only if you qualify and file the claim.</figcaption>
+      </figure>
+      {% include "video-schema.njk" %}
+      {% endif %}{% endfor %}
+
       <h2>Who qualifies for the Prop 19 base year value transfer?</h2>
       <ul>
         <li><strong>Age:</strong> you (or, if you're married, either spouse) must be at least 55 when you sell your original home. You can be under 55 when you buy the replacement.</li>

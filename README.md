@@ -72,6 +72,13 @@ After that, every `git push` publishes automatically.
 
 ---
 
+## Add a video
+
+Add a block to **`videos.js`** (YouTube ID, date, title, description). The newest one
+automatically leads the Videos page and the homepage "Latest video" section.
+
+---
+
 ## Launching a new market later (the franchise clone)
 
 Copy this whole project, then edit **one file** — `src/_data/site.js` — changing the
