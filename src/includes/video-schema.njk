@@ -1,0 +1,11 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": {{ video.title | dump | safe }},
+  "description": {{ video.description | dump | safe }},
+  "thumbnailUrl": "https://i.ytimg.com/vi/{{ video.id }}/hqdefault.jpg",
+  "uploadDate": "{{ video.date }}",
+  "embedUrl": "https://www.youtube.com/embed/{{ video.id }}"
+}
+</script>

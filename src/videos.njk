@@ -1,0 +1,33 @@
+---
+layout: base.njk
+permalink: /videos/
+title: "Should You Downsize Your Home in Los Angeles? | Alex Padilla"
+description: "Should you downsize? Alex Padilla answers the questions longtime Los Angeles homeowners ask about selling, Prop 19 and moving after 55, in short videos."
+---
+<section class="page-hero">
+  <div class="glow-top"></div>
+  <div class="wrap">
+    <div class="hero-rule"></div>
+    <p class="eyebrow">What's Happening in LA</p>
+    <h1>Should you downsize your home in {{ site.city }}?</h1>
+    <p class="intro">It depends on three things: what your home is worth today, what a move would do to your property taxes, and how much house you still want to take care of. In these short videos, {{ site.advisor.short }} walks longtime {{ site.city }} homeowners through those decisions in plain English.</p>
+  </div>
+</section>
+<section class="post-list">
+  <div class="wrap">
+    <div class="items">
+      {% for video in videos %}
+      <article class="video-item">
+        {% if video.question %}<h2>{{ video.question }}</h2>
+        <p class="answer">{{ video.answer }}</p>{% endif %}
+        {% include "video-embed.njk" %}
+        <span class="meta">{{ video.date | readableDate }}</span>
+        {% if video.question %}<h3>{{ video.title }}</h3>{% else %}<h2>{{ video.title }}</h2>
+        <p>{{ video.description }}</p>{% endif %}
+        {% if video.topic %}<a class="more" href="{{ video.topic.url }}">{{ video.topic.label }} &rarr;</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% for video in videos %}{% include "video-schema.njk" %}{% endfor %}

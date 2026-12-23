@@ -31,6 +31,9 @@ module.exports = function (eleventyConfig) {
     year: new Date().getFullYear(),
   });
 
+  // YouTube episodes, newest first (edit videos.js to add one)
+  eleventyConfig.addGlobalData("videos", require("./videos.js"));
+
   // Date helpers
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("readableDate", (d) =>
