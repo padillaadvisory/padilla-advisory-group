@@ -38,7 +38,7 @@ ogTitle: "Padilla Advisory Group | Downsizing & Inherited-Home Sales in Los Ange
     "itemListElement":[
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Prop 19 Equity & Tax Base Portability","description":"We help qualifying homeowners 55+ carry their current Prop 13 property tax base to a replacement home anywhere in California, protecting the tax advantage they have built while they downsize."}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Inherited & Trust Estate Sales","description":"For executors, successor trustees, and heirs. We coordinate probate-compliant sales and work alongside your CPA or trust attorney so the numbers are handled right."}},
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Turnkey Concierge & Decluttering","description":"We manage the city's best estate-sale liquidators, clean-out services, light prep, and premier staging companies, with zero out-of-pocket costs until close of escrow."}}
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Turnkey Concierge & Decluttering","description":"Our curated list of vendors handles the clean-out, organizing, estate sale, prep, and staging, and we manage them for you. Staging and prep costs are deferred through our preferred lending partner and paid at closing, subject to qualification."}}
     ]
   },
   "parentOrganization": {"@type":"Organization","name":"PLG Estates"},
@@ -175,12 +175,11 @@ ogTitle: "Padilla Advisory Group | Downsizing & Inherited-Home Sales in Los Ange
       </div>
       <div class="concierge reveal" id="concierge">
         <div>
-          <p class="eyebrow">Included with either one</p>
           <h3>Concierge Prep &amp; Clean-Out</h3>
-          <p>A home full of 40 years of memories can feel impossible to sell. We bring in our curated list of vendors and manage the work for you, with <strong>zero out-of-pocket costs until close of escrow.*</strong> Rather skip it all? Sell as-is.</p>
+          <p>A home full of 40 years of memories can feel impossible to sell. {% endraw %}{% include "concierge-text.njk" %}{% raw %}</p>
         </div>
-        <ul><li>Organizing &amp; sorting</li><li>Estate sales</li><li>Clean-out crews</li><li>Light prep</li><li>Staging</li></ul>
-        <p class="fine">*Prep and staging costs are deferred through our preferred lending partner and paid at closing, subject to qualification.</p>
+        <ul><li>Clean-out crews</li><li>Organizing &amp; sorting</li><li>Estate sales</li><li>Light prep</li><li>Staging</li></ul>
+        <p class="fine">{% endraw %}{% include "concierge-note.njk" %}{% raw %}</p>
       </div>
     </div>
   </section>
