@@ -1,0 +1,89 @@
+---
+layout: base.njk
+permalink: /for-attorneys/
+title: "Need an Agent for a Trust or Probate Sale in Los Angeles? | For Attorneys"
+description: "For probate, trust, and family law attorneys: how Alex Padilla at PLG Estates handles a client's Los Angeles home sale, and how to send the details."
+---
+<section class="page-hero">
+  <div class="glow-top"></div>
+  <div class="wrap">
+    <div class="hero-rule"></div>
+    <p class="eyebrow">For Attorneys</p>
+    <h1>Need an agent for a trust or probate sale in {{ site.city }}?</h1>
+    <p class="intro">You handle the legal work. We handle the house: valuation, clean-out, preparation, marketing, and closing, coordinated with you from the start.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="#matter">Send us a matter</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How we work with you</p>
+      <h2>What do we take off your desk?</h2>
+    </div>
+    <div class="pillars" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));">
+      <div class="pillar"><div class="mark"></div><div class="k">Authority first</div><p>Before the home is listed, we confirm with you who can sell and whether the sale needs court confirmation.</p></div>
+      <div class="pillar"><div class="mark"></div><div class="k">A supported price</div><p>You and your client get a market valuation with the comparable sales behind it. Date-of-death appraisals stay with your appraiser or the probate referee.</p></div>
+      <div class="pillar"><div class="mark"></div><div class="k">The house itself</div><p>We coordinate sorting, donation, estate-sale and clean-out teams, and light prep. If an as-is sale makes more sense, we say so.</p></div>
+      <div class="pillar"><div class="mark"></div><div class="k">Legal stays with you</div><p>Legal questions come back to you, and tax questions go to the CPA. We don't advise your client on either.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Quick answers</p>
+      <h2>What do attorneys ask first?</h2>
+    </div>
+    <div>
+      <details><summary>What kinds of matters do you take?</summary><p>Trust sales, probate sales with or without court confirmation, inherited homes, and homes being sold in a divorce.</p></details>
+      <details><summary>Can the home be sold quietly?</summary><p>Yes. It can go on the open market or be offered off-market. That choice belongs to your client, with your advice.</p></details>
+      <details><summary>Does the home need to be cleared out first?</summary><p>No. We can arrange the clean-out, or sell the home as-is.</p></details>
+      <details><summary>Where do you work?</summary><p>Studio City, Sherman Oaks, Encino, the Hollywood Hills, West Hollywood, Beverly Hills, and surrounding areas across Los Angeles.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="matter">
+  <div class="glow-top"></div>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Send us a matter</p>
+      <h2>Tell us about the property.</h2>
+      <p>Just the basics. Please leave out confidential or privileged details.</p>
+    </div>
+    <div class="contact-grid">
+      <form name="attorney" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="attorney" />
+        <p style="display:none"><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <label for="a-name">Name</label>
+        <input id="a-name" name="name" type="text" autocomplete="name" required />
+        <label for="a-firm">Firm</label>
+        <input id="a-firm" name="firm" type="text" autocomplete="organization" />
+        <label for="a-email">Email</label>
+        <input id="a-email" name="email" type="email" autocomplete="email" required />
+        <label for="a-phone">Phone (optional)</label>
+        <input id="a-phone" name="phone" type="tel" autocomplete="tel" />
+        <label for="a-matter">Matter type</label>
+        <select id="a-matter" name="matter" required>
+          <option value="">Choose one</option>
+          <option>Trust sale</option>
+          <option>Probate sale</option>
+          <option>Divorce</option>
+          <option>Other</option>
+        </select>
+        <label for="a-address">Property address</label>
+        <input id="a-address" name="address" type="text" autocomplete="off" />
+        <label for="a-timeline">Timeline</label>
+        <input id="a-timeline" name="timeline" type="text" placeholder="For example, a hearing date or a target closing" />
+        <button class="btn btn-primary" type="submit">Send the details</button>
+      </form>
+      <aside class="contact-aside">
+        <div class="line"><span class="lab">Call or text</span><a href="tel:{{ site.phoneHref }}">{{ site.phoneDisplay }}</a></div>
+        <div class="line"><span class="lab">Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+        <div class="line"><span class="lab">Advisor</span><span>{{ site.advisor.short }}, {{ site.brokerage }}<br />CA DRE #{{ site.advisor.dre }}</span></div>
+      </aside>
+    </div>
+  </div>
+</section>

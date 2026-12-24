@@ -24,28 +24,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css?v=3" />
+<link rel="stylesheet" href="/assets/css/site.css?v=4" />
 </head>
 <body>
 <header class="site">
   <div class="wrap nav">
     <a href="/" aria-label="{{ site.name }} home"><img class="brand-logo" src="/assets/logo-navy.png" alt="{{ site.name }}" /></a>
     <nav class="nav-links" aria-label="Primary">
-      <a class="plain" href="/#advisor">Advisor</a>
       <details class="svc"><summary>Services</summary><div class="drop">{% include "service-links.njk" %}</div></details>
-      <a class="plain" href="/#playbook">Free Guide</a>
-      <a class="plain" href="/blog/">Blog</a>
-      <a class="plain" href="/videos/">Videos</a>
-      <a class="plain" href="/#faq">FAQ</a>
+      <a class="plain" href="/for-attorneys/">For Attorneys</a>
+      <details class="svc"><summary>Resources</summary><div class="drop">{% include "resource-links.njk" %}</div></details>
+      <a class="plain" href="/about/">About</a>
       <a class="btn btn-primary" href="/#contact">Request a valuation</a>
       <details class="mobile-menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><div class="drop">
-        <a href="/#advisor">Advisor</a>
         <p>Services</p>
         <div class="group">{% include "service-links.njk" %}</div>
-        <a href="/#playbook">Free Guide</a>
-        <a href="/blog/">Blog</a>
-        <a href="/videos/">Videos</a>
-        <a href="/#faq">FAQ</a>
+        <a href="/for-attorneys/">For Attorneys</a>
+        <a href="/about/">About</a>
+        <p>Resources</p>
+        {% include "resource-links.njk" %}
       </div></details>
     </nav>
   </div>
