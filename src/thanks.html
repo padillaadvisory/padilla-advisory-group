@@ -17,7 +17,9 @@
     background:linear-gradient(180deg,#02193C 0%,#0a244a 55%,#03152f 100%);color:var(--paper);
     font-family:var(--sans);text-align:center;padding:2rem;}
   .card{max-width:560px;}
-  .logo{height:44px;margin:0 auto 2.4rem;display:block;}
+  .logos{display:flex;align-items:center;justify-content:center;gap:1.4rem;margin:0 0 2.6rem;}
+  .logo{height:84px;width:auto;display:block;} .plg{height:126px;width:auto;display:block;}
+  @media(max-width:480px){.logos{gap:1rem;} .logo{height:62px;} .plg{height:93px;}}
   .eyebrow{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600;}
   h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,6vw,3.4rem);color:#fff;line-height:1.08;margin:.8rem 0 1rem;}
   p{color:#C9D0DC;font-size:1.1rem;line-height:1.6;margin:0 auto 2rem;max-width:44ch;}
@@ -26,18 +28,20 @@
   .btn:hover{background:var(--gold-bright);transform:translateY(-2px);}
   .back{display:block;margin-top:2rem;color:#8f9bb0;font-size:.9rem;text-decoration:none;}
   .back:hover{color:var(--gold);}
-  .tag{font-family:var(--serif);font-style:italic;color:#8f9bb0;margin-top:2.6rem;}
+  .tag{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.65rem;margin:2.6rem auto 0;}
+  footer{max-width:640px;margin-top:3rem;font-size:.84rem;line-height:1.6;color:#aab5c7;} footer a{color:inherit;}
   :focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
 </style>
 </head>
 <body>
   <div class="card">
-    <img class="logo" src="/assets/logo-white.png" alt="Padilla Advisory Group" />
+    <div class="logos"><img class="logo" src="/assets/logo-white.png" alt="Padilla Advisory Group at PLG Estates" /><img class="plg" src="/assets/logo-plg.jpg" alt="PLG Estates" /></div>
     <p class="eyebrow">Message received</p>
     <h1>Thank you &mdash; we'll be in touch.</h1>
     <p>Thanks for reaching out. Alex will follow up personally, usually within one business day. If it's time-sensitive, call or text (424) 344-8164.</p>
     <a class="btn" href="/">Back to the site</a>
     <p class="tag">Guiding your next chapter.</p>
   </div>
+  <footer>Padilla Advisory Group at PLG Estates &middot; Alex Padilla, CA DRE #01984740. 9800 Wilshire Blvd, Beverly Hills, CA 90212. Equal Housing Opportunity. <a href="/privacy/">Privacy Policy</a></footer>
 </body>
 </html>

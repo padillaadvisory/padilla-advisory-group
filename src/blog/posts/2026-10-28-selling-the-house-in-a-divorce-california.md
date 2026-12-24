@@ -9,7 +9,7 @@ The house is usually the biggest asset in a divorce and the one with the most em
 
 ## Decide first: sell, buy out, or defer
 
-California is a community property state, so the marital home is generally treated as owned equally, regardless of whose name is on the title or who paid the mortgage. That leaves three basic paths:
+California is a community property state, so a home bought during the marriage is generally treated as owned equally, whatever the title says. A home one spouse owned before marriage, or received as a gift or inheritance, may be partly or fully separate property, so ask your attorney how yours is classified. That leaves three basic paths:
 
 - **Sell and split the net proceeds.** After the mortgage and closing costs, what's left is divided. On an $800,000 home with a $400,000 loan, expect roughly $350,000 to split, or about $175,000 each, once costs come out.
 - **Buyout.** One spouse keeps the house and pays the other their share of the equity, usually by refinancing into their own name. The spouse keeping the home has to qualify for the loan alone, which is the step that sinks many buyouts at today's rates.
@@ -28,7 +28,7 @@ A pricing opinion from a listing agent is a different tool. It tells you what th
 The federal home sale exclusion lets a single owner exclude up to $250,000 of gain on a primary residence and a married couple filing jointly up to $500,000, provided the ownership and use tests are met (generally two of the last five years). The date the divorce becomes final matters:
 
 - If you're still legally married at year-end, you're treated as married for the full year, and may be able to claim the larger joint exclusion.
-- If the divorce is final by year-end, each spouse is treated as single and can exclude up to $250,000 of their own share.
+- If the divorce is final by year-end, each spouse is treated as single and can exclude up to $250,000 of their own share, if they meet the ownership and use tests.
 
 There's a second trap: if one spouse moves out and the sale drags on, that spouse can eventually fail the two-year use test. A divorce agreement can address this by allowing the other spouse to stay in the home for a defined period, but it generally has to be negotiated before the divorce is final. Your CPA and attorney should settle this before the listing agreement is signed.
 
