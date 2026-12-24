@@ -325,3 +325,13 @@ form select{width:100%;padding:.85rem 1rem;border:1px solid rgba(255,255,255,.24
 form select:focus{outline:2px solid var(--gold);border-color:transparent;}
 form ::placeholder{color:#aab5c7;}
 .guide-form ::placeholder{color:#6b7480;}
+
+.concierge{margin-top:1.4rem;background:var(--navy);color:#D9DEE8;border-radius:3px;padding:2.2rem 1.8rem;display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem 3rem;align-items:center;}
+.concierge .eyebrow{color:var(--gold);font-size:.74rem;}
+.concierge h3{color:#fff;font-size:1.9rem;margin:.5rem 0 .6rem;}
+.concierge p{margin:0;font-size:1rem;} .concierge strong{color:#fff;}
+.concierge ul{list-style:none;margin:0;padding:0;}
+.concierge li{padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.16);}
+.concierge li:last-child{border-bottom:0;}
+.concierge .fine{grid-column:1/-1;font-size:.84rem;color:#aab5c7;}
+@media(max-width:760px){.concierge{grid-template-columns:1fr;}}
