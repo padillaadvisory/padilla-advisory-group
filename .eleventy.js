@@ -20,7 +20,7 @@ module.exports = function (eleventyConfig) {
     partner: { name: "Peter Lorimer", org: "PLG Estates" },
     production: {
       stat: "$100M+",
-      line: "In 2025, Alex \u2014 working in tandem with Peter Lorimer at PLG Estates \u2014 was part of a team that closed over $100 million in Los Angeles home sales."
+      line: "In 2025, Alex led the Peter Lorimer team at PLG Estates, which closed more than $100 million in Los Angeles home sales."
     },
     phoneDisplay: "(424) 344-8164",
     phoneHref: "+14243448164",
