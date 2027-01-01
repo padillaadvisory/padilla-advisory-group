@@ -342,3 +342,12 @@ form ::placeholder{color:#aab5c7;}
 @media(max-width:480px){.nav .btn .long{display:none;} .brand-logo{height:40px;} .brand-plg{height:60px;} .brand{gap:.5rem;}}
 @media(max-width:374px){.nav .nav-links>.btn{display:none;}}
 footer .legal a{color:inherit;}
+
+.guide-form.stacked{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;max-width:520px;}
+.guide-form.stacked label{color:#3a4350;margin:0 0 .35rem;}
+.guide-form.stacked input{padding:.9rem 1rem;border:1px solid var(--line);background:#fff;color:var(--ink);min-width:0;width:100%;}
+.guide-form.stacked button{margin:0;align-self:end;white-space:normal;}
+.guide .fine{margin:1rem 0 0;font-size:.88rem;color:#5b636e;max-width:520px;}
+@media(max-width:560px){.guide-form.stacked{grid-template-columns:1fr;}}
+.guide + .article-cta{margin-top:0;}
+#guide{scroll-margin-top:80px;}
