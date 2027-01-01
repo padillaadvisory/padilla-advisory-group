@@ -350,3 +350,4 @@ footer .legal a{color:inherit;}
 .guide .fine{margin:1rem 0 0;font-size:.88rem;color:#5b636e;max-width:520px;}
 @media(max-width:560px){.guide-form.stacked{grid-template-columns:1fr;}}
 .guide + .article-cta{margin-top:0;}
+#guide{scroll-margin-top:80px;}
